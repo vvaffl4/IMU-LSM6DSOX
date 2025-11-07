@@ -3,8 +3,8 @@ project(imu VERSION 0.1.0 LANGUAGES C CXX)
 
 add_executable(imu 
     source/Types.hpp
-    source/InertiaMeasurementUnit.hpp
-    source/InertiaMeasurementUnit.cpp
+    source/IMU.hpp
+    source/IMU.cpp
     source/main.cpp)
 
 target_link_libraries(

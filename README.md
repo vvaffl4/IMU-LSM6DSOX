@@ -1,6 +1,6 @@
 # IMU - LSM6DSOX
 
-A small repository housing a class to communicate with the LSM6DSOX IMU from Raspberry Pi 5 (possibly earlier versions) using the I2C. This project depends on WiringPi, but WiringPi can easily be replaced.
+A small repository housing a class to communicate with the LSM6DSOX Inertia Measurement Unit (IMU) from Raspberry Pi 5 (possibly earlier versions) using the I2C. This project depends on WiringPi, but WiringPi can easily be replaced.
 
 ## Build (On RPI)
 

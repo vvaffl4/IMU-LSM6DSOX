@@ -9,7 +9,7 @@
 #include <asm/ioctl.h>
 #include <cmath>
 
-#include "InertiaMeasurementUnit.hpp"
+#include "IMU.hpp"
 
 // #define DEVICE_ID 0x6A // 1101010 - 7 bit
 

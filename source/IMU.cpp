@@ -1,4 +1,4 @@
-#include "InertiaMeasurementUnit.hpp"
+#include "IMU.hpp"
 
 namespace IMU
 {
